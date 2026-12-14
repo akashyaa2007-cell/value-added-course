@@ -1,0 +1,128 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOK73ykv4LAVUQQCHoWEAN1",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/akashyaa2007-cell/value-added-course/blob/main/day%201%20task%202%2014/12/26\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xtqDoojWuDb4",
+        "outputId": "59d04bed-b169-460b-9813-20f2e5570859"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 7\n",
+            "Positive Number\n"
+          ]
+        }
+      ],
+      "source": [
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num > 0:\n",
+        "    print(\"Positive Number\")\n",
+        "elif num < 0:\n",
+        "    print(\"Negative Number\")\n",
+        "else:\n",
+        "    print(\"Zero\")"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "task 2"
+      ],
+      "metadata": {
+        "id": "FxRyi8IYxWr0"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num % 2 == 0:\n",
+        "    print(\"Even Number\")\n",
+        "else:\n",
+        "    print(\"Odd Number\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OZQkcC6tw2fx",
+        "outputId": "e2851570-ff46-47a8-80fe-19a8e103c540"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 6\n",
+            "Even Number\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "age = int(input(\"Enter your age: \"))\n",
+        "\n",
+        "if age >= 18:\n",
+        "    print(\"Eligible to vote\")\n",
+        "else:\n",
+        "    print(\"Not eligible to vote\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "STkzMA8xyHaf",
+        "outputId": "872bf6eb-1674-4a48-9a0f-47c95a6610b8"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your age: 19\n",
+            "Eligible to vote\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
